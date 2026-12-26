@@ -1,0 +1,71 @@
+{
+  "eliteRoomChance": 0,
+  "props": {
+    "doorColor": 7681473,
+    "musicIntro": "music/default/prisonstart_intro.ogg",
+    "viewerColor": 2370433,
+    "musicLoop": "music/default/prisonstart_loop.ogg",
+    "zDoorColor": 12684325,
+    "noAdditionalElite": true,
+    "viewerY": 1.25,
+    "chromaColor": 39679,
+    "biomeType": 0,
+    "loadingDescColor": 6652612,
+    "loadingColor": 464424
+  },
+  "biome": "PrisonStart",
+  "doubleUps": 0,
+  "group": 0,
+  "quarterUpsBC3": 0,
+  "quarterUpsBC4": 0,
+  "eliteWanderChance": 0,
+  "index": 0,
+  "worldDepth": 0,
+  "icon": {
+    "x": 50,
+    "y": 15,
+    "file": "cardIcons.png",
+    "size": 24
+  },
+  "cellBonus": 0,
+  "mobs": [
+    {
+      "mob": "Zombie",
+      "quantityFactor": 1,
+      "singleRoom": false,
+      "minCombatRoomsBefore": 1,
+      "minDifficulty": 0,
+      "props": {},
+      "spawnWith": []
+    },
+    {
+      "mob": "Archer",
+      "quantityFactor": 1,
+      "singleRoom": false,
+      "minCombatRoomsBefore": 0,
+      "minDifficulty": 0,
+      "maxDifficulty": 2,
+      "props": {},
+      "spawnWith": []
+    }
+  ],
+  "mobDensity": 0.6,
+  "specificLoots": [],
+  "mapDepth": 1,
+  "specificSubBiome": [],
+  "minGold": 0,
+  "tripleUps": 0,
+  "flagsProps": {
+    "lootFlags": 0,
+    "visualFlags": 0,
+    "metaFlags": 0,
+    "gameplayFlags": 0,
+    "genFlags": 525
+  },
+  "baseLootLevel": 1,
+  "loreDescriptions": [],
+  "parallax": [],
+  "__original_Index": 1000,
+  "__separator_group_ID": 0,
+  "__separator_group_Name": "MainLevels"
+}

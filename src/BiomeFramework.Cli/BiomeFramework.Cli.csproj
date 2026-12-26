@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>biome</AssemblyName>
+    <RootNamespace>BiomeFramework.Cli</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../BiomeFramework.Core/BiomeFramework.Core.csproj" />
+    <EmbeddedResource Include="../../LICENSE" LogicalName="LICENSE.txt" />
+  </ItemGroup>
+</Project>

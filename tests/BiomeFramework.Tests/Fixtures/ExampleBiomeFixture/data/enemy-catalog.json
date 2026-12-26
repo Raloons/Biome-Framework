@@ -1,0 +1,24 @@
+{
+  "schema": "bf-enemy-catalog/1",
+  "note": "Example Biome planning catalog. Only the two enemies used by the example are listed, with small authored planning values (not an exported game database). Replace or extend these entries from your own local game data; this catalog drives validation and the planning estimate, not native spawning.",
+  "enemies": {
+    "Zombie": {
+      "active": true,
+      "dlc": false,
+      "genTags": 0,
+      "minPfSize": 8,
+      "pfCost": 0.5,
+      "maxPerRoom": 0,
+      "maxPerPlatform": 3
+    },
+    "Archer": {
+      "active": true,
+      "dlc": false,
+      "genTags": 0,
+      "minPfSize": 6,
+      "pfCost": 1.0,
+      "maxPerRoom": 0,
+      "maxPerPlatform": 0
+    }
+  }
+}

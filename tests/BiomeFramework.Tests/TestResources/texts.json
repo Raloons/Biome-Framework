@@ -1,0 +1,17 @@
+[
+  {
+    "id": "example.notice",
+    "title": "Conservatory Notice",
+    "caption": "The glass has long since gone, but the lamps still burn along the old garden walk. Someone keeps them lit."
+  },
+  {
+    "id": "example.upper",
+    "title": "Upper Landing",
+    "caption": "From up here the whole conservatory is visible: stairs, a bridge of old planks and a lift that still answers its plates."
+  },
+  {
+    "id": "example.garden",
+    "title": "Garden Plaque",
+    "caption": "The beds are gone, but the ferns still push up through the old stone every spring."
+  }
+]

@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BiomeFramework.Cli/BiomeFramework.Cli.csproj" />
+    <Project Path="src/BiomeFramework.Core/BiomeFramework.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BiomeFramework.Tests/BiomeFramework.Tests.csproj" />
+  </Folder>
+</Solution>

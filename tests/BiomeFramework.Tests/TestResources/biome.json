@@ -1,0 +1,17 @@
+{
+  "level": "BF_ExampleBiome",
+  "passage": "T_BF_ExampleBiome",
+  "name": "Example Biome",
+  "passageName": "Passage to Example Biome",
+  "exit": "T_Courtyard",
+  "roomPrefix": "BF_ExampleBiome_",
+  "pictures": "biomes/examplebiome/",
+  "entrance": "PrisonStart",
+  "entranceMode": "physical",
+  "entranceUid": "bf-entrance-T_BF_ExampleBiome",
+  "entranceColor": 9120738,
+  "entranceCondition": "Always",
+  "passageBase": "T_Courtyard",
+  "difficultyDonor": "PrisonStart",
+  "lookBiome": "PrisonStart"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "BF_ExampleBiome_Hybrid",
+  "type": "Combat",
+  "active": false,
+  "flags": 4,
+  "group": 1,
+  "__original_Index": 1011,
+  "__separator_group_ID": 1,
+  "__separator_group_Name": "Common"
+}

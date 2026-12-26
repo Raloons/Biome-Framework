@@ -1,0 +1,6 @@
+# Keep text outputs identical across operating systems (the checks compare bytes).
+* text=auto eol=lf
+*.png binary
+*.wav binary
+*.dll binary
+*.pak binary

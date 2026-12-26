@@ -1,0 +1,14 @@
+{
+  "schema": "bf-room-variants/1",
+  "rooms": {
+    "BF_ExampleBiome_Hybrid": [
+      "BF_ExampleBiome_Hybrid",
+      "BF_ExampleBiome_Hybrid__v1"
+    ],
+    "BF_ExampleBiome_Procedural": [
+      "BF_ExampleBiome_Procedural",
+      "BF_ExampleBiome_Procedural__v1",
+      "BF_ExampleBiome_Procedural__v2"
+    ]
+  }
+}

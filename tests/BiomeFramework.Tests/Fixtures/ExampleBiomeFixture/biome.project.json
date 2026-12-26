@@ -1,0 +1,14 @@
+{
+  "schema": "bf-biome-project/1",
+  "frameworkVersion": "0.1.0",
+  "name": "ExampleBiome",
+  "biomeId": "BF_ExampleBiome",
+  "displayName": "Example Biome",
+  "project": "ExampleBiome.csproj",
+  "entryPoint": "Program.cs",
+  "definition": "ExampleDefinition.cs",
+  "rooms": "rooms/",
+  "assets": "assets/",
+  "enemyCatalog": "data/enemy-catalog.json",
+  "previewStatus": "RELEASE CANDIDATE — OFFLINE VERIFIED; NATIVE ACCEPTANCE PENDING"
+}

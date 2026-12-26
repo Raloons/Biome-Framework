@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>BiomeFramework.Core</AssemblyName>
+    <RootNamespace>BiomeFramework</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../BiomeFramework.Game/Shared/EntranceCatalog.cs" Link="Shared/EntranceCatalog.cs" />
+    <Compile Include="../BiomeFramework.Game/Shared/PassageServiceCatalog.cs" Link="Shared/PassageServiceCatalog.cs" />
+    <EmbeddedResource Include="../../data/stock-levels.json" LogicalName="stock-levels.json" />
+    <EmbeddedResource Include="../BiomeFramework.Game/**/*.cs" LogicalName="game/%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Selection/DeterministicGraphPlan.cs" LogicalName="game/Shared/DeterministicGraphPlan.cs" />
+  </ItemGroup>
+</Project>

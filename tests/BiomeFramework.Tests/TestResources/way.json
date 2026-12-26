@@ -1,0 +1,75 @@
+{
+  "pools": {
+    "start": [
+      "Entrance"
+    ],
+    "combat": [
+      "Courtyard",
+      "Hall",
+      "Gallery",
+      "Bridge",
+      "Climb",
+      "Lift"
+    ],
+    "generated": [
+      "Procedural",
+      "Hybrid"
+    ],
+    "end": [
+      "Exit"
+    ],
+    "route:generated_wing:step:step1": [
+      "Entrance"
+    ],
+    "route:generated_wing:step:step2": [
+      "Procedural"
+    ],
+    "route:generated_wing:step:step3": [
+      "Hybrid"
+    ],
+    "route:generated_wing:step:step4": [
+      "Exit"
+    ],
+    "route:generated_wing:branch:gallery_detour:step:step1": [
+      "Gallery"
+    ]
+  },
+  "ways": [
+    [
+      "start",
+      "combat",
+      "combat",
+      "end"
+    ],
+    [
+      "start",
+      "combat",
+      "end"
+    ],
+    [
+      "start",
+      "generated",
+      "end"
+    ],
+    [
+      "route:generated_wing:step:step1",
+      "route:generated_wing:step:step2",
+      "route:generated_wing:step:step3",
+      "route:generated_wing:step:step4"
+    ],
+    [
+      "route:generated_wing:step:step1",
+      "route:generated_wing:step:step2",
+      "route:generated_wing:branch:gallery_detour:step:step1",
+      "route:generated_wing:step:step3",
+      "route:generated_wing:step:step4"
+    ]
+  ],
+  "wayWeights": [
+    1,
+    1,
+    1,
+    0.75,
+    0.25
+  ]
+}

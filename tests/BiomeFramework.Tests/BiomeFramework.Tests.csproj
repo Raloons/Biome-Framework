@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>BiomeFramework.Tests</AssemblyName>
+    <RootNamespace>BiomeFramework.Tests</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <TieredPGO>false</TieredPGO>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs" />
+    <Compile Include="Fixtures/ExampleBiomeFixture/ExampleDefinition.cs" Link="Fixtures/ExampleBiomeFixture/ExampleDefinition.cs" />
+    <Compile Include="../../src/BiomeFramework.Game/Shared/*.cs" Exclude="../../src/BiomeFramework.Game/Shared/EntranceCatalog.cs;../../src/BiomeFramework.Game/Shared/PassageServiceCatalog.cs" Link="Game/Shared/%(Filename)%(Extension)" />
+    <Compile Include="../../src/BiomeFramework.Game/Environment/*.cs" Exclude="../../src/BiomeFramework.Game/Environment/EnvironmentMod.cs" Link="Game/Environment/%(Filename)%(Extension)" />
+    <Compile Include="../../src/BiomeFramework.Game/Playable/Projection.cs" Link="Game/Playable/Projection.cs" />
+    <Compile Include="../../src/BiomeFramework.Game/Playable/GraphPlan.cs" Link="Game/Playable/GraphPlan.cs" />
+    <Compile Include="../../src/BiomeFramework.Game/Playable/GraphAssembly.cs" Link="Game/Playable/GraphAssembly.cs" />
+    <Compile Include="../../src/BiomeFramework.Game/Playable/EntrancePolicy.cs" Link="Game/Playable/EntrancePolicy.cs" />
+    <Compile Include="../../src/BiomeFramework.Game/Playable/EntranceAdapter.cs" Link="Game/Playable/EntranceAdapter.cs" />
+    <Compile Include="../../src/BiomeFramework.Game/Playable/NativeBossActivation.cs" Link="Game/Playable/NativeBossActivation.cs" />
+    <Compile Include="../../src/BiomeFramework.Game/Playable/DisposableIsolation.cs" Link="Game/Playable/DisposableIsolation.cs" />
+    <Compile Include="../../src/BiomeFramework.Game/Playable/CatalogPolicy.cs" Link="Game/Playable/CatalogPolicy.cs" />
+    <EmbeddedResource Include="TestResources/biome.json" LogicalName="biome.json" />
+    <EmbeddedResource Include="TestResources/way.json" LogicalName="way.json" />
+    <EmbeddedResource Include="TestResources/biome-plan.json" LogicalName="biome-plan.json" />
+    <EmbeddedResource Include="TestResources/room-variants.json" LogicalName="room-variants.json" />
+    <EmbeddedResource Include="TestResources/texts.json" LogicalName="texts.json" />
+    <EmbeddedResource Include="TestResources/level.json" LogicalName="level.json" />
+    <EmbeddedResource Include="TestResources/rooms/*.json" LogicalName="room-%(Filename).json" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/BiomeFramework.Core/BiomeFramework.Core.csproj" />
+    <ProjectReference Include="../../src/BiomeFramework.Cli/BiomeFramework.Cli.csproj" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+</Project>
